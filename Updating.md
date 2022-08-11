@@ -1,0 +1,1 @@
+to update just type `npm i easyfivem@latest -g` and you're done
